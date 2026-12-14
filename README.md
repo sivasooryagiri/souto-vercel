@@ -1,8 +1,18 @@
-# Soluto on Vercel
+# Soluto
 
-The build generates the existing pages and assets in `dist/`. Vercel serves those files and runs the consultation and Work With Us forms as Node.js functions. The site uses no Python process, database, or SMTP server.
+The build generates the existing pages and assets in `dist/`. Netlify or Vercel serves those files and runs the consultation and Work With Us forms as Node.js functions. The site uses no Python process, database, or SMTP server.
 
-## Build and deploy
+## Deploy on Netlify
+
+Link this repository and deploy the `main` branch from the repository root.
+The checked-in `netlify.toml` selects Node.js 22, runs `npm run build`, publishes
+`dist`, and routes both forms through Netlify Functions.
+
+In Netlify, add the three variables listed below with Functions scope and redeploy.
+Use a Resend-verified sender address. Test both forms on the live URL and check
+that both the submissions inbox and the submitter receive their emails.
+
+## Deploy on Vercel
 
 1. Use Node.js 22 and run `npm ci` followed by `npm run build`.
 2. Import the project root into Vercel or run `npx vercel` from this directory with an authorized account. The checked-in configuration selects the **Other** framework preset, `npm run build`, and the `dist` output directory. Vercel discovers the two functions in `api/`.

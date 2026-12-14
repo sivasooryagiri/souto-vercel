@@ -1,0 +1,21 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+[functions]
+  directory = "netlify/functions"
+
+[[redirects]]
+  from = "/submit"
+  to = "/.netlify/functions/submit"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/work-with-us-submit"
+  to = "/.netlify/functions/work-with-us-submit"
+  status = 200
+  force = true
