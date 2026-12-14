@@ -12,8 +12,8 @@ The build generates the existing pages and assets in `dist/`. Vercel serves thos
 | Variable | Value |
 | --- | --- |
 | `RESEND_API_KEY` | Resend sending API key |
-| `EMAIL_FROM` | Sender on a verified domain, such as `Soluto <noreply@soluto.in>` |
-| `EMAIL_RCV` | Inbox for submissions, such as `office@soluto.in` |
+| `EMAIL_FROM` | Sender on a verified domain, such as `Soluto <inbox@example.com>` |
+| `EMAIL_RCV` | Inbox for submissions, such as `inbox@example.com` |
 
 The production pages use `https://soluto.in` for canonical URLs, social sharing metadata and the sitemap. Both forms send two emails per submission. Identical submissions use the same Resend idempotency key so that a retry within Resend's idempotency window can reuse the original batch.
 

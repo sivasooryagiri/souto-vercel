@@ -1,0 +1,384 @@
+<style>
+  /* ---
+  DESIGN V3: MODERN & ELEGANT
+  Primary Accent (Blue): #036dda
+  Secondary Accent (Green): #198754
+  --- */
+
+  /* Global Font & Base Styles */
+  body, h1, h2, h3, h4, h5, h6, .sitename, .navmenu a, .btn-getstarted, .breadcrumbs ol li {
+    font-family: 'Montserrat', sans-serif;
+  }
+  body {
+    background-color: #f8f9fa;
+  }
+  .lead {
+    font-weight: 400;
+    color: #5a6470; 
+  }
+
+  /* --- CARD STYLES --- */
+  .service-card {
+    background: #ffffff;
+    border: 1px solid #e9ecef;
+    border-radius: 12px;
+    padding: 35px 30px;
+    text-align: left;
+    height: 100%;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.07);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .service-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.12);
+  }
+
+  /* Icon Wrapper */
+  .service-icon-wrapper {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: #e6f0ff; /* Light blue default */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 25px;
+    font-size: 28px;
+    color: #036dda; /* Blue default */
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+
+  /* Engaging hover effect for the icon */
+  .service-card:hover .service-icon-wrapper {
+    background-color: #036dda; /* Blue default */
+    color: #ffffff;
+  }
+  
+  .service-card h4 {
+    font-weight: 600;
+    margin-bottom: 12px;
+    font-size: 1.2rem;
+    color: #1a202c;
+  }
+  
+  .service-card p {
+    color: #5a6470;
+    line-height: 1.6;
+    font-size: 0.95rem;
+    margin-bottom: 20px;
+  }
+
+  /* Bullet points */
+  .service-card ul {
+    list-style: none;
+    padding-left: 0;
+    font-size: 0.9rem;
+    color: #5a6470;
+  }
+  .service-card ul li {
+    padding-left: 1.3em; 
+    position: relative;
+    margin-bottom: 8px;
+  }
+  .service-card ul li::before {
+    content: '✓';
+    color: #036dda; /* Blue default */
+    font-weight: bold;
+    position: absolute;
+    left: 0;
+    top: 1px;
+  }
+
+  /* --- NEW: GREEN HIGHLIGHT CARD FOR SHOPIFY --- */
+  .service-card-highlight-green {
+    border-top: 4px solid #198754; /* Green border */
+  }
+  
+  .service-card-highlight-green:hover {
+    box-shadow: 0 12px 35px rgba(25, 135, 84, 0.2); /* Green glow */
+  }
+
+  .service-card-highlight-green .service-icon-wrapper {
+    background-color: #e8f3ee; /* Light green */
+    color: #198754; /* Green */
+  }
+
+  .service-card-highlight-green:hover .service-icon-wrapper {
+    background-color: #198754; /* Green */
+    color: #ffffff;
+  }
+
+  .service-card-highlight-green ul li::before {
+    color: #198754; /* Green checkmarks */
+  }
+  /* --- END GREEN HIGHLIGHT --- */
+
+  /* Strategic Process Section */
+  .process-step {
+    text-align: center;
+    padding: 20px;
+  }
+  .process-icon {
+    width: 65px;
+    height: 65px;
+    background: #e6f0ff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+    font-size: 26px;
+    color: #036dda;
+  }
+  .process-step h5 {
+    font-weight: 600;
+    margin-bottom: 10px;
+    color: #1a202c;
+  }
+  
+  /* CTA Section */
+  ._cta_block {
+    background: #ffffff;
+    padding: 80px 0;
+    text-align: center;
+    border-top: 1px solid #e9ecef;
+  }
+  ._cta_block h2 {
+    font-weight: 700;
+    color: #1a202c;
+  }
+  ._cta_block .btn-getstarted {
+    background: #036dda;
+    color: #fff;
+    font-weight: 600;
+    padding: 14px 40px;
+    border-radius: 50px;
+    transition: background-color 0.3s ease;
+    border: none;
+  }
+  ._cta_block .btn-getstarted:hover {
+    background: #024b9a;
+  }
+
+  /* Page Title */
+  .page-title.dark-background {
+    background-color: #000000;
+  }
+  .service-icon-wrapper img {
+  max-width: 38px; /* Controls the size of your logo */
+  height: auto;
+}
+
+
+
+.custom-img {
+  border-radius: 20px; /* more round corners */
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3); /* normal shadow */
+  transition: all 0.4s ease-in-out; /* smooth hover effect */
+}
+
+/* Hover effect ONLY for the image */
+.custom-img:hover {
+  box-shadow: 0 8px 8px #19875470; /* stronger blue glow */
+  transform: scale(1.02); /* slight zoom */
+}
+
+/* On large screens make image smaller */
+@media (min-width: 992px) {
+  .custom-img {
+    max-width: 70%;   /* shrink image on desktop */
+    display: block;
+    margin: 0 auto;   /* center image */
+  }
+}
+
+</style>
+
+<main class="main">
+
+  <div class="page-title dark-background">
+    <div class="container position-relative">
+      <h1>Web & E-commerce Solutions</h1>
+      <p>We build high-performance websites and online stores that captivate audiences and drive business growth.</p>
+      <nav class="breadcrumbs">
+        <ol>
+          <li><a href="/">Home</a></li>
+          <li class="current">Web & E-commerce</li>
+        </ol>
+      </nav>
+    </div>
+  </div>
+
+  <section id="service-details" class="service-details section">
+    <div class="container">
+
+      <div class="row gy-5 align-items-center">
+        <div class="col-lg-6" data-aos="fade-up">
+          <h2>Your Digital Storefront, Perfected.</h2>
+          <p class="lead">
+            In the digital marketplace, your website is your most valuable asset. It’s your 24/7 salesperson, your brand ambassador, and your platform for growth. We specialize in creating custom web experiences that are not only beautiful but also intuitive, fast, and conversion-focused.
+          </p>
+          <p>
+            From stunning portfolios for creatives to robust e-commerce platforms for retailers, we translate your vision into a pixel-perfect reality that delivers results.
+          </p>
+        </div>
+        <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+          <img src="/static/img/services/services-2.webp" alt="A sleek e-commerce website displayed on a laptop" class="img-fluid custom-img">
+        </div>
+      </div>
+
+      <div class="py-5 my-5">
+        <div class="text-center mb-5" data-aos="fade-up">
+          <h3>Our Comprehensive Web Solutions</h3>
+          <p class="lead">A complete suite of services to build, launch, and grow your online presence.</p>
+        </div>
+
+     <div class="row gy-5">
+          <div class="col-md-6 col-lg-4 d-flex" data-aos="fade-up" data-aos-delay="100">
+            <div class="service-card service-card-highlight-green h-100">
+              <div class="service-icon-wrapper">
+                <img src="/static/img/shopify-logo.png" alt="Shopify Logo">
+              </div>
+              <h4>Shopify E-commerce Stores</h4>
+              <p>Launch your online store on the world's most powerful e-commerce platform, customized to fit your brand perfectly.</p>
+              <ul>
+                <li>Custom Theme Development</li>
+                <li>App Integration & Automation</li>
+                <li>Migration from Other Platforms</li>
+                <li>Conversion Rate Optimization</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 d-flex" data-aos="fade-up" data-aos-delay="200">
+            <div class="service-card h-100">
+              <div class="service-icon-wrapper">
+                <i class="bi bi-code-slash"></i>
+              </div>
+              <h4>Custom Web Development</h4>
+              <p>For unique business needs, we build bespoke web applications from the ground up with scalable and secure code.</p>
+              <ul>
+                <li>Front-End & Back-End Dev</li>
+                <li>Custom CMS Solutions</li>
+                <li>Third-Party API Integrations(👾Chatbots)</li>
+                <li>Scalable Cloud Architecture</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 d-flex" data-aos="fade-up" data-aos-delay="300">
+            <div class="service-card h-100">
+              <div class="service-icon-wrapper">
+                <i class="bi bi-palette"></i>
+              </div>
+              <h4>Web & UI/UX Design</h4>
+              <p>We craft beautiful and intuitive interfaces that create delightful user experiences and guide visitors to action.</p>
+              <ul>
+                <li>Wireframing & Prototyping</li>
+                <li>Responsive for All Devices</li>
+                <li>User Journey Mapping</li>
+                <li>Brand Identity Integration</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 d-flex" data-aos="fade-up" data-aos-delay="100">
+            <div class="service-card h-100">
+              <div class="service-icon-wrapper">
+                <i class="bi bi-briefcase"></i>
+              </div>
+              <h4>Portfolio & Personal Websites</h4>
+              <p>Showcase your skills, work, or personal brand with a unique and professional website designed to impress.</p>
+              <ul>
+                <li>Creative & Modern Layouts</li>
+                <li>Fast Loading Speeds</li>
+                <li>Easy Content Management</li>
+                <li>Contact & Social Media Links</li>
+              </ul>
+            </div>
+          </div>
+          
+          <div class="col-md-6 col-lg-4 d-flex" data-aos="fade-up" data-aos-delay="200">
+            <div class="service-card h-100">
+              <div class="service-icon-wrapper">
+                <i class="bi bi-shop-window"></i>
+              </div>
+              <h4>Marketplace Solutions</h4>
+              <p>Building complex platforms to connect buyers and sellers, complete with vendor dashboards and secure payments.</p>
+              <ul>
+                <li>Multi-vendor Management</li>
+                <li>Secure Payment Gateways</li>
+                <li>Review & Rating Systems</li>
+                <li>Commission Structures</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 d-flex" data-aos="fade-up" data-aos-delay="300">
+            <div class="service-card h-100">
+              <div class="service-icon-wrapper">
+                <i class="bi bi-shield-check"></i>
+              </div>
+              <h4>Optimization & Maintenance</h4>
+              <p>Protect your investment with our ongoing support, ensuring your site remains fast, secure, and up-to-date.</p>
+              <ul>
+                <li>Performance & Speed Audits</li>
+                <li>Security Hardening & Scans</li>
+                <li>Regular Backups & Updates</li>
+                <li>Dedicated Technical Support</li>
+              </ul>
+            </div>
+          </div>
+        </div> 
+      <div class="py-5 my-5">
+          <div class="text-center mb-5" data-aos="fade-up">
+              <h3>Our Development Lifecycle</h3>
+              <p class="lead">A structured process that ensures quality, clarity, and success from start to finish.</p>
+          </div>
+          <div class="row">
+              <div class="col-md-3" data-aos="fade-up" data-aos-delay="100">
+                  <div class="process-step">
+                      <div class="process-icon"><i class="bi bi-compass"></i></div>
+                      <h5>1. Discover & Strategize</h5>
+                      <p>We start by understanding your goals, audience, and technical needs to create a detailed project blueprint.</p>
+                  </div>
+              </div>
+              <div class="col-md-3" data-aos="fade-up" data-aos-delay="200">
+                  <div class="process-step">
+                      <div class="process-icon"><i class="bi bi-pencil-square"></i></div>
+                      <h5>2. Design & Prototype</h5>
+                      <p>Our team creates wireframes and visual designs, allowing you to see and feel the user experience before we code.</p>
+                  </div>
+              </div>
+              <div class="col-md-3" data-aos="fade-up" data-aos-delay="300">
+                  <div class="process-step">
+                      <div class="process-icon"><i class="bi bi-braces"></i></div>
+                      <h5>3. Develop & Build</h5>
+                      <p>Using clean, efficient code, our developers bring the approved designs to life on a secure staging server.</p>
+                  </div>
+              </div>
+              <div class="col-md-3" data-aos="fade-up" data-aos-delay="400">
+                  <div class="process-step">
+                      <div class="process-icon"><i class="bi bi-rocket-takeoff"></i></div>
+                      <h5>4. Launch & Optimize</h5>
+                      <p>After rigorous testing, we deploy your site and monitor its performance to ensure a flawless launch and ongoing success.</p>
+                  </div>
+              </div>
+          </div>
+      </div>
+
+      <section class="_cta_block">
+        <div class="container text-center" data-aos="zoom-in">
+          <h2>Ready to Build Your Digital Future?</h2>
+          <p class="py-3">Let's discuss your project and how we can bring your vision to life online. The first step is a conversation.</p>
+          <a href="/#contact" class="btn-getstarted">Get a Free Project Quote</a>
+        </div>
+      </section>
+
+    </div>
+  </section>
+
+</main>

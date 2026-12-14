@@ -1,0 +1,337 @@
+<style>
+  /* ---
+  REDESIGN V3: MODERN & ELEGANT
+  Primary Accent: #036dda
+  --- */
+
+  /* Global Font & Base Styles */
+  body, h1, h2, h3, h4, h5, h6, .sitename, .navmenu a, .btn-getstarted, .breadcrumbs ol li {
+    font-family: 'Montserrat', sans-serif;
+  }
+  body {
+    background-color: #f8f9fa;
+  }
+  .lead {
+    font-weight: 400;
+    color: #5a6470; 
+  }
+
+  /* --- CARD REDESIGN --- */
+  .service-card {
+    background: #ffffff;
+    border: 1px solid #e9ecef;
+    border-radius: 12px;
+    padding: 35px 30px;
+    text-align: left;
+    height: 100%;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.07);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+    overflow: hidden; /* Good practice for containing child elements */
+  }
+
+  .service-card:hover {
+    transform: translateY(-6px); /* More subtle lift */
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.12);
+  }
+
+  /* NEW: Icon Wrapper for a more modern look */
+  .service-icon-wrapper {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: #e6f0ff; /* Light blue accent */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 25px;
+    font-size: 28px;
+    color: #036dda;
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+
+  /* NEW: Engaging hover effect for the icon */
+  .service-card:hover .service-icon-wrapper {
+    background-color: #036dda;
+    color: #ffffff;
+  }
+  
+  .service-card h4 {
+    font-weight: 600;
+    margin-bottom: 12px;
+    font-size: 1.2rem;
+    color: #1a202c;
+  }
+  
+  .service-card p {
+    color: #5a6470;
+    line-height: 1.6;
+    font-size: 0.95rem;
+    margin-bottom: 20px; /* More space between description and list */
+  }
+
+  /* Styling for bullet points */
+  .service-card ul {
+    list-style: none;
+    padding-left: 0;
+    font-size: 0.9rem;
+    color: #5a6470;
+  }
+  .service-card ul li {
+    padding-left: 1.3em; 
+    position: relative;
+    margin-bottom: 8px;
+  }
+  .service-card ul li::before {
+    content: '✓'; /* Switched to a checkmark for a more positive feel */
+    color: #036dda;
+    font-weight: bold;
+    position: absolute;
+    left: 0;
+    top: 1px;
+  }
+
+  /* NEW: Highlight Card (Replaces the solid blue _seo_card) */
+  .service-card-highlight {
+    /* No background color, stands out with a border */
+    border-top: 4px solid #036dda;
+  }
+  
+  /* Give the highlight card a special blue glow on hover */
+  .service-card-highlight:hover {
+    box-shadow: 0 12px 35px rgba(3, 109, 218, 0.2);
+  }
+
+  /* --- END CARD REDESIGN --- */
+
+  /* Strategic Process Section (Unchanged) */
+  .process-step {
+    text-align: center;
+    padding: 20px;
+  }
+  .process-icon {
+    width: 65px;
+    height: 65px;
+    background: #e6f0ff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+    font-size: 26px;
+    color: #036dda;
+  }
+  .process-step h5 {
+    font-weight: 600;
+    margin-bottom: 10px;
+    color: #1a202c;
+  }
+  
+  /* CTA Section (Unchanged) */
+  ._cta_block {
+    background: #ffffff;
+    padding: 80px 0;
+    text-align: center;
+    border-top: 1px solid #e9ecef;
+  }
+  ._cta_block h2 {
+    font-weight: 700;
+    color: #1a202c;
+  }
+  ._cta_block .btn-getstarted {
+    background: #036dda;
+    color: #fff;
+    font-weight: 600;
+    padding: 14px 40px;
+    border-radius: 50px;
+    transition: background-color 0.3s ease;
+    border: none;
+  }
+  ._cta_block .btn-getstarted:hover {
+    background: #024b9a;
+  }
+
+  /* Page Title (Unchanged) */
+  .page-title.dark-background {
+    background-color: #000000;
+  }
+  
+
+
+
+  .custom-img {
+  border-radius: 20px; /* more round corners */
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3); /* normal shadow */
+  transition: all 0.4s ease-in-out; /* smooth hover effect */
+}
+
+/* Hover effect ONLY for the image */
+.custom-img:hover {
+  box-shadow: 0 8px 8px #036fda7e; /* stronger blue glow */
+  transform: scale(1.02); /* slight zoom */
+}
+/* On large screens make image smaller */
+@media (min-width: 992px) {
+  .custom-img {
+    max-width: 70%;   /* shrink image on desktop */
+    display: block;
+    margin: 0 auto;   /* center image */
+  }
+}
+</style>
+
+<main class="main">
+
+  <div class="page-title dark-background">
+    <div class="container position-relative">
+      <h1>Digital Marketing</h1>
+      <p>We engineer data-driven strategies that connect, convert, and create lasting brand momentum.</p>
+      <nav class="breadcrumbs">
+        <ol>
+          <li><a href="/">Home</a></li>
+          <li class="current">Digital Marketing</li>
+        </ol>
+      </nav>
+    </div>
+  </div>
+
+  <section id="service-details" class="service-details section">
+    <div class="container">
+
+      <div class="row gy-5 align-items-center">
+        <div class="col-lg-6" data-aos="fade-up">
+          <h2>From Invisible to Influential</h2>
+          <p class="lead">
+            In today's digital noise, just being online isn't enough. You need to be discovered. Our digital marketing services are designed to elevate your brand from the background to the spotlight, driving meaningful engagement and measurable growth.
+          </p>
+          <p>
+            We don't just run campaigns; we build ecosystems where your audience can thrive, and your business can flourish.
+          </p>
+        </div>
+        <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+          <img src="/static/img/services/services-1.webp" alt="A team collaborating on a digital marketing strategy" class="img-fluid custom-img">
+        </div>
+      </div>
+
+      <div class="py-5 my-5">
+        <div class="text-center mb-5" data-aos="fade-up">
+          <h3>A Multi-Faceted Approach to Growth</h3>
+          <p class="lead">Our expertise covers the full spectrum of digital marketing to deliver holistic results.</p>
+        </div>
+
+        <div class="row gy-5">
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+            <div class="service-card service-card-highlight h-100">
+              <div class="service-icon-wrapper">
+                <i class="bi bi-graph-up-arrow"></i>
+              </div>
+              <h4>Search Engine Optimization</h4>
+              <p>The foundation of all digital success. We secure your place at the top of search results for sustainable, organic traffic.</p>
+              <ul>
+                <li>Technical SEO Audits</li>
+                <li>Keyword & Market Research</li>
+                <li>On-Page & Off-Page Strategy</li>
+                <li>Content & Link Building</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+            <div class="service-card h-100">
+              <div class="service-icon-wrapper">
+                <i class="bi bi-chat-square-heart"></i>
+              </div>
+              <h4>Social Media Marketing</h4>
+              <p>We build vibrant communities around your brand, transforming followers into loyal advocates through engaging content.</p>
+              <ul>
+                <li>Content Strategy & Creation</li>
+                <li>Community Management</li>
+                <li>Platform-Specific Campaigns</li>
+                <li>Analytics & Reporting</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="300">
+            <div class="service-card h-100">
+              <div class="service-icon-wrapper">
+                <i class="bi bi-bullseye"></i>
+              </div>
+              <h4>Performance Marketing</h4>
+              <p>Achieve immediate impact and maximize ROI with precisely targeted Ads and data-driven campaign optimization.</p>
+              <ul>
+                <li>Paid Search (PPC) & Display</li>
+                <li>Social Media Advertising</li>
+                <li>Conversion Rate Optimization</li>
+                <li>A/B Testing & Analytics</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="400">
+            <div class="service-card h-100">
+                <div class="service-icon-wrapper">
+                  <i class="bi bi-person-check"></i>
+                </div>
+              <h4>Influencer & Community</h4>
+              <p>Connect with your audience through trusted voices that build credibility and drive authentic conversations about your brand.</p>
+              <ul>
+                <li>Influencer Identification</li>
+                <li>Campaign Management</li>
+                <li>Brand Advocacy Programs</li>
+                <li>Performance Tracking & ROI</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="py-5 my-5">
+          <div class="text-center mb-5" data-aos="fade-up">
+              <h3>Our Strategic Process</h3>
+              <p class="lead">A proven methodology for turning ambitious goals into tangible outcomes.</p>
+          </div>
+          <div class="row">
+              <div class="col-md-3" data-aos="fade-up" data-aos-delay="100">
+                  <div class="process-step">
+                      <div class="process-icon"><i class="bi bi-search"></i></div>
+                      <h5>1. Discover & Analyze</h5>
+                      <p>We dive deep into your brand, audience, and competitors to uncover key insights and opportunities.</p>
+                  </div>
+              </div>
+              <div class="col-md-3" data-aos="fade-up" data-aos-delay="200">
+                  <div class="process-step">
+                      <div class="process-icon"><i class="bi bi-lightbulb"></i></div>
+                      <h5>2. Strategize & Plan</h5>
+                      <p>We craft a bespoke, multi-channel marketing roadmap designed to achieve your specific business objectives.</p>
+                  </div>
+              </div>
+              <div class="col-md-3" data-aos="fade-up" data-aos-delay="300">
+                  <div class="process-step">
+                      <div class="process-icon"><i class="bi bi-rocket-takeoff"></i></div>
+                      <h5>3. Execute & Launch</h5>
+                      <p>Our team brings the strategy to life with creative campaigns, technical precision, and flawless execution.</p>
+                  </div>
+              </div>
+              <div class="col-md-3" data-aos="fade-up" data-aos-delay="400">
+                  <div class="process-step">
+                      <div class="process-icon"><i class="bi bi-clipboard-data"></i></div>
+                      <h5>4. Optimize & Report</h5>
+                      <p>We continuously monitor performance, refine our approach, and provide transparent reports on what matters most.</p>
+                  </div>
+              </div>
+          </div>
+      </div>
+
+      <section class="_cta_block">
+        <div class="container text-center" data-aos="zoom-in">
+          <h2>Ready to Dominate Your Market?</h2>
+          <p class="py-3">Let's build a powerful digital strategy that drives real results. The first step is a conversation.</p>
+          <a href="/#contact" class="btn-getstarted">Schedule Your Free Consultation</a>
+        </div>
+      </section>
+
+    </div>
+  </section>
+
+</main>

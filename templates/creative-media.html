@@ -1,0 +1,376 @@
+<style>
+  /* ---
+  DESIGN V3: MODERN & ELEGANT
+  Primary Accent (Blue): #036dda
+  Secondary Accent (Green): #198754
+  Tertiary Accent (Purple): #6f42c1
+  --- */
+
+  /* Global Font & Base Styles */
+  body, h1, h2, h3, h4, h5, h6, .sitename, .navmenu a, .btn-getstarted, .breadcrumbs ol li {
+    font-family: 'Montserrat', sans-serif;
+  }
+  body {
+    background-color: #f8f9fa;
+  }
+  .lead {
+    font-weight: 400;
+    color: #5a6470; 
+  }
+
+  /* --- CARD STYLES (Universal) --- */
+  .service-card {
+    background: #ffffff;
+    border: 1px solid #e9ecef;
+    border-radius: 12px;
+    padding: 35px 30px;
+    text-align: left;
+    height: 100%;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.07);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .service-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.12);
+  }
+
+  /* Default Icon Wrapper */
+  .service-icon-wrapper {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: #e6f0ff; /* Light blue default */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 25px;
+    font-size: 28px;
+    color: #036dda; /* Blue default */
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+  .service-icon-wrapper img {
+    max-width: 38px;
+    height: auto;
+  }
+  .service-card:hover .service-icon-wrapper {
+    background-color: #036dda; /* Blue default */
+    color: #ffffff;
+  }
+  
+  /* Card Content Styles */
+  .service-card h4 {
+    font-weight: 600;
+    margin-bottom: 12px;
+    font-size: 1.2rem;
+    color: #1a202c;
+  }
+  .service-card p {
+    color: #5a6470;
+    line-height: 1.6;
+    font-size: 0.95rem;
+    margin-bottom: 20px;
+  }
+  .service-card ul {
+    list-style: none;
+    padding-left: 0;
+    font-size: 0.9rem;
+    color: #5a6470;
+  }
+  .service-card ul li {
+    padding-left: 1.3em; 
+    position: relative;
+    margin-bottom: 8px;
+  }
+  .service-card ul li::before {
+    content: '✓';
+    color: #036dda; /* Blue default */
+    font-weight: bold;
+    position: absolute;
+    left: 0;
+    top: 1px;
+  }
+  
+  /* --- NEW: PURPLE HIGHLIGHT CARD FOR CREATIVE --- */
+  .service-card-highlight-purple {
+    border-top: 4px solid #6f42c1; /* Purple border */
+  }
+  .service-card-highlight-purple:hover {
+    box-shadow: 0 12px 35px rgba(111, 66, 193, 0.2); /* Purple glow */
+  }
+  .service-card-highlight-purple .service-icon-wrapper {
+    background-color: #f1eefe; /* Light purple */
+    color: #6f42c1; /* Purple */
+  }
+  .service-card-highlight-purple:hover .service-icon-wrapper {
+    background-color: #6f42c1; /* Purple */
+    color: #ffffff;
+  }
+  .service-card-highlight-purple ul li::before {
+    color: #6f42c1; /* Purple checkmarks */
+  }
+  /* --- END PURPLE HIGHLIGHT --- */
+
+  /* Strategic Process Section */
+  .process-step {
+    text-align: center;
+    padding: 20px;
+  }
+  .process-icon {
+    width: 65px;
+    height: 65px;
+    background: #eef0ff; /* Light purple to match theme */
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+    font-size: 26px;
+    color: #036dda; /* Purple to match theme */
+  }
+  .process-step h5 {
+    font-weight: 600;
+    margin-bottom: 10px;
+    color: #1a202c;
+  }
+  
+  /* CTA Section */
+  ._cta_block {
+    background: #ffffff;
+    padding: 80px 0;
+    text-align: center;
+    border-top: 1px solid #e9ecef;
+  }
+  ._cta_block h2 {
+    font-weight: 700;
+    color: #1a202c;
+  }
+  ._cta_block .btn-getstarted {
+    background: #036dda; /* Purple to match theme */
+    color: #fff;
+    font-weight: 600;
+    padding: 14px 40px;
+    border-radius: 50px;
+    transition: background-color 0.3s ease;
+    border: none;
+  }
+  ._cta_block .btn-getstarted:hover {
+    background: #036dda;
+  }
+
+  /* Page Title */
+  .page-title.dark-background {
+    background-color: #000000;
+  }
+
+
+    .custom-img {
+  border-radius: 20px; /* more round corners */
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3); /* normal shadow */
+  transition: all 0.4s ease-in-out; /* smooth hover effect */
+}
+
+/* Hover effect ONLY for the image */
+.custom-img:hover {
+  box-shadow: 0 8px 8px #036fda7e; /* stronger blue glow */
+  transform: scale(1.02); /* slight zoom */
+}
+/* On large screens make image smaller */
+@media (min-width: 992px) {
+  .custom-img {
+    max-width: 70%;   /* shrink image on desktop */
+    display: block;
+    margin: 0 auto;   /* center image */
+  }
+}
+</style>
+
+<main class="main">
+
+  <div class="page-title dark-background">
+    <div class="container position-relative">
+      <h1>Creative & Media Production</h1>
+      <p>We bring your brand's story to life through strategic design and compelling media.</p>
+      <nav class="breadcrumbs">
+        <ol>
+          <li><a href="/">Home</a></li>
+          <li class="current">Creative & Media</li>
+        </ol>
+      </nav>
+    </div>
+  </div>
+
+  <section id="service-details" class="service-details section">
+    <div class="container">
+
+      <div class="row gy-5 align-items-center">
+        <div class="col-lg-6" data-aos="fade-up">
+          <h2>More Than Pixels. It's Your Presence.</h2>
+          <p class="lead">
+            We bring brands to life through a complete suite of creative services. From building a strong foundation with brand identity to delivering striking visual campaigns and professional media production, we ensure your brand communicates with impact.
+          </p>
+          <p>
+            Our approach blends creativity with strategy, crafting visual narratives and experiences that captivate audiences and forge a lasting connection with your brand.
+          </p>
+        </div>
+        <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+          <img src="/static/img/about/media.webp" alt="A creative designer working on a visual project on a tablet" class="img-fluid custom-img">
+        </div>
+      </div>
+
+      <div class="py-5 my-5">
+        <div class="text-center mb-5" data-aos="fade-up">
+          <h3>Our Creative Capabilities</h3>
+          <p class="lead">A full spectrum of creative and media services under one roof.</p>
+        </div>
+
+        <div class="row gy-5">
+          <div class="col-md-6 col-lg-4 d-flex" data-aos="fade-up" data-aos-delay="100">
+            <div class="service-card service-card-highlight-purple h-100">
+              <div class="service-icon-wrapper">
+                <i class="bi bi-gem"></i>
+              </div>
+              <h4>Brand Identity & Logo Design</h4>
+              <p>We build the strategic and visual foundation of your brand to ensure it's memorable, consistent, and authentic.</p>
+              <ul>
+                <li>Logo Design & Systems</li>
+                <li>Brand Guidelines</li>
+                <li>Color & Typography Palettes</li>
+                <li>Stationery & Asset Design</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 d-flex" data-aos="fade-up" data-aos-delay="200">
+            <div class="service-card h-100">
+              <div class="service-icon-wrapper">
+                <i class="bi bi-vector-pen"></i>
+              </div>
+              <h4>Visual & Graphic Design</h4>
+              <p>Crafting stunning, on-brand visuals for all your marketing channels, from digital ads to print collateral.</p>
+              <ul>
+                <li>Marketing Materials</li>
+                <li>Social Media Graphics</li>
+                <li>UI/UX Visual Assets</li>
+                <li>Infographics & Data Viz</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 d-flex" data-aos="fade-up" data-aos-delay="300">
+            <div class="service-card h-100">
+              <div class="service-icon-wrapper">
+                <i class="bi bi-camera-reels"></i>
+              </div>
+              <h4>Photography & Videography</h4>
+              <p>Professional in-house production to capture your products, people, and stories with high-quality photo and video.</p>
+              <ul>
+                <li>Product & Lifestyle Shoots</li>
+                <li>Corporate Headshots</li>
+                <li>Event Coverage</li>
+                <li>Promotional & Brand Videos</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 d-flex" data-aos="fade-up" data-aos-delay="100">
+            <div class="service-card h-100">
+              <div class="service-icon-wrapper">
+                <i class="bi bi-film"></i>
+              </div>
+              <h4>Motion Graphics & Editing</h4>
+              <p>Bringing your brand to life with engaging animations and seamless post-production video editing.</p>
+              <ul>
+                <li>Animated Logos & Titles</li>
+                <li>Explainer Videos</li>
+                <li>Social Media Animations</li>
+                <li>Professional Video Editing</li>
+              </ul>
+            </div>
+          </div>
+          
+          <div class="col-md-6 col-lg-4 d-flex" data-aos="fade-up" data-aos-delay="200">
+            <div class="service-card h-100">
+              <div class="service-icon-wrapper">
+                <i class="bi bi-lightbulb"></i>
+              </div>
+              <h4>Content & Campaign Creation</h4>
+              <p>Developing strategic content and memorable creative campaigns that resonate with your audience and drive action.</p>
+              <ul>
+                <li>Campaign Concepting</li>
+                <li>Creative Copywriting</li>
+                <li>Content Strategy</li>
+                <li>Digital & Print Ad Creatives</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 d-flex" data-aos="fade-up" data-aos-delay="300">
+            <div class="service-card h-100">
+              <div class="service-icon-wrapper">
+                <i class="bi bi-file-earmark-slides"></i>
+              </div>
+              <h4>Presentation & Deck Design</h4>
+              <p>Transforming your ideas into clear, compelling, and professionally designed presentations that win over any audience.</p>
+              <ul>
+                <li>Corporate Pitch Decks</li>
+                <li>Sales & Marketing Decks</li>
+                <li>Webinar & Event Slides</li>
+                <li>Custom Template Design</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="py-5 my-5">
+          <div class="text-center mb-5" data-aos="fade-up">
+              <h3>Our Creative Process</h3>
+              <p class="lead">A collaborative journey from initial idea to final masterpiece, ensuring your vision is realized.</p>
+          </div>
+          <div class="row">
+              <div class="col-md-3" data-aos="fade-up" data-aos-delay="100">
+                  <div class="process-step">
+                      <div class="process-icon"><i class="bi bi-chat-dots"></i></div>
+                      <h5>1. Brief & Discovery</h5>
+                      <p>We dive deep into your goals, audience, and vision to establish a clear creative brief and project scope.</p>
+                  </div>
+              </div>
+              <div class="col-md-3" data-aos="fade-up" data-aos-delay="200">
+                  <div class="process-step">
+                      <div class="process-icon"><i class="bi bi-lightbulb"></i></div>
+                      <h5>2. Concept & Ideation</h5>
+                      <p>Our team brainstorms and develops initial concepts and mood boards to define the creative direction.</p>
+                  </div>
+              </div>
+              <div class="col-md-3" data-aos="fade-up" data-aos-delay="300">
+                  <div class="process-step">
+                      <div class="process-icon"><i class="bi bi-tools"></i></div>
+                      <h5>3. Create & Produce</h5>
+                      <p>This is where the magic happens. We execute the design, photography, or video production based on the approved concept.</p>
+                  </div>
+              </div>
+              <div class="col-md-3" data-aos="fade-up" data-aos-delay="400">
+                  <div class="process-step">
+                      <div class="process-icon"><i class="bi bi-check2-circle"></i></div>
+                      <h5>4. Refine & Deliver</h5>
+                      <p>We incorporate your feedback through revision rounds and deliver the polished, final assets ready for launch.</p>
+                  </div>
+              </div>
+          </div>
+      </div>
+
+      <section class="_cta_block">
+        <div class="container text-center" data-aos="zoom-in">
+          <h2>Ready to Create Something Unforgettable?</h2>
+          <p class="py-3">Let's collaborate on a creative project that makes your brand stand out from the crowd.</p>
+          <a href="/#contact" class="btn-getstarted">Start Your Creative Project</a>
+        </div>
+      </section>
+
+    </div>
+  </section>
+
+</main>

@@ -1,0 +1,57 @@
+{
+  "/": {
+    "template": "index.html",
+    "title": "Soluto | Growth Partner for Marketing, Web, Creative & BI",
+    "description": "Soluto helps businesses grow with clear strategy and modern solutions across digital marketing, web & e-commerce, creative media, and consulting & BI."
+  },
+  "/Digital-Marketing": {
+    "template": "digitalmarketing.html",
+    "title": "Digital Marketing",
+    "description": "Digital marketing services from Soluto that drive traffic, leads, and growth across channels with clear strategy and execution."
+  },
+  "/Web-and-Ecomerce": {
+    "template": "web.html",
+    "title": "Web & E-commerce",
+    "description": "Web & e-commerce services from Soluto: fast, modern sites and online stores built to convert and scale."
+  },
+  "/Creative-Media-Production": {
+    "template": "creative-media.html",
+    "title": "Creative & Media Production",
+    "description": "Creative & media production by Soluto: brand identity, design, content, and storytelling that connect with audiences."
+  },
+  "/Consulting-Bi": {
+    "template": "consulting.html",
+    "title": "Consulting & BI Solutions",
+    "description": "Consulting & BI services from Soluto to turn data into clear decisions, scalable systems, and measurable growth."
+  },
+  "/Payment-Policy": {
+    "template": "pay.html",
+    "title": "Pricing Policy - Soluto",
+    "description": "Read Soluto’s payment and pricing policy, including terms for project billing, deposits, and service delivery."
+  },
+  "/Terms-of-Service": {
+    "template": "terms.html",
+    "title": "Terms of Service - Soluto",
+    "description": "Soluto’s terms of service covering engagement scope, responsibilities, and service conditions."
+  },
+  "/Portfolio": {
+    "template": "under-dev.html",
+    "title": "Page Under Development - Soluto",
+    "description": "This page is under development. Check back soon for new updates from Soluto."
+  },
+  "/Blog": {
+    "template": "under-dev.html",
+    "title": "Page Under Development - Soluto",
+    "description": "This page is under development. Check back soon for new updates from Soluto."
+  },
+  "/About-Soluto": {
+    "template": "about.html",
+    "title": "About Soluto - Our Story & Mission",
+    "description": "Learn about Soluto’s mission, philosophy, and collaborative approach to helping businesses grow with smarter strategy and modern solutions."
+  },
+  "/Work-With-Us": {
+    "template": "work-with-us.html",
+    "title": "Work With Us - Soluto",
+    "description": "Join Soluto’s network. Submit your profile to collaborate on digital marketing, web, creative, and consulting projects."
+  }
+}

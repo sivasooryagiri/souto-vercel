@@ -1,0 +1,381 @@
+<style>
+  /* ---
+  DESIGN V3: MODERN & ELEGANT
+  Primary Accent (Blue): #036dda
+  Secondary Accent (Green): #198754
+  Tertiary Accent (Purple): #6f42c1
+  Quaternary Accent (Orange): #fd7e14
+  --- */
+
+  /* Global Font & Base Styles */
+  body, h1, h2, h3, h4, h5, h6, .sitename, .navmenu a, .btn-getstarted, .breadcrumbs ol li {
+    font-family: 'Montserrat', sans-serif;
+  }
+  body {
+    background-color: #f8f9fa;
+  }
+  .lead {
+    font-weight: 400;
+    color: #5a6470; 
+  }
+
+  /* --- CARD STYLES (Universal) --- */
+  .service-card {
+    background: #ffffff;
+    border: 1px solid #e9ecef;
+    border-radius: 12px;
+    padding: 35px 30px;
+    text-align: left;
+    height: 100%;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.07);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .service-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.12);
+  }
+
+  /* Default Icon Wrapper */
+  .service-icon-wrapper {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: #e6f0ff; /* Light blue default */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 25px;
+    font-size: 28px;
+    color: #036dda; /* Blue default */
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+  .service-icon-wrapper img {
+    max-width: 38px;
+    height: auto;
+  }
+  .service-card:hover .service-icon-wrapper {
+    background-color: #036dda; /* Blue default */
+    color: #ffffff;
+  }
+  
+  /* Card Content Styles */
+  .service-card h4 {
+    font-weight: 600;
+    margin-bottom: 12px;
+    font-size: 1.2rem;
+    color: #1a202c;
+  }
+  .service-card p {
+    color: #5a6470;
+    line-height: 1.6;
+    font-size: 0.95rem;
+    margin-bottom: 20px;
+  }
+  .service-card ul {
+    list-style: none;
+    padding-left: 0;
+    font-size: 0.9rem;
+    color: #5a6470;
+  }
+  .service-card ul li {
+    padding-left: 1.3em; 
+    position: relative;
+    margin-bottom: 8px;
+  }
+  .service-card ul li::before {
+    content: '✓';
+    color: #036dda; /* Blue default */
+    font-weight: bold;
+    position: absolute;
+    left: 0;
+    top: 1px;
+  }
+  
+  /* --- NEW: ORANGE HIGHLIGHT CARD FOR CONSULTING --- */
+  .service-card-highlight-orange {
+    border-top: 4px solid #fd7e14; /* Orange border */
+  }
+  .service-card-highlight-orange:hover {
+    box-shadow: 0 12px 35px rgba(253, 126, 20, 0.25); /* Orange glow */
+  }
+  .service-card-highlight-orange .service-icon-wrapper {
+    background-color: #fff8f0; /* Light orange */
+    color: #fd7e14; /* Orange */
+  }
+  .service-card-highlight-orange:hover .service-icon-wrapper {
+    background-color: #fd7e14; /* Orange */
+    color: #ffffff;
+  }
+  .service-card-highlight-orange ul li::before {
+    color: #fd7e14; /* Orange checkmarks */
+  }
+  /* --- END ORANGE HIGHLIGHT --- */
+
+  /* Strategic Process Section */
+  .process-step {
+    text-align: center;
+    padding: 20px;
+  }
+  .process-icon {
+    width: 65px;
+    height: 65px;
+    background: #ffffff; /* Light orange to match theme */
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+    font-size: 26px;
+    color: #036dda; /* Orange to match theme */
+  }
+  .process-step h5 {
+    font-weight: 600;
+    margin-bottom: 10px;
+    color: #1a202c;
+  }
+  
+  /* CTA Section */
+  ._cta_block {
+    background: #ffffff;
+    padding: 80px 0;
+    text-align: center;
+    border-top: 1px solid #e9ecef;
+  }
+  ._cta_block h2 {
+    font-weight: 700;
+    color: #1a202c;
+  }
+  ._cta_block .btn-getstarted {
+    background: #036dda; /* Orange to match theme */
+    color: #fff;
+    font-weight: 600;
+    padding: 14px 40px;
+    border-radius: 50px;
+    transition: background-color 0.3s ease;
+    border: none;
+  }
+  ._cta_block .btn-getstarted:hover {
+    background: #036dda;
+  }
+
+  /* Page Title */
+  .page-title.dark-background {
+    background-color: #000000;
+  }
+
+
+
+    ._cta_block {
+    background: #ffffff;
+    padding: 80px 0;
+    text-align: center;
+    border-top: 1px solid #e9ecef;
+  }
+  ._cta_block h2 {
+    font-weight: 700;
+    color: #1a202c;
+  }
+  ._cta_block .btn-getstarted {
+    background: #036dda; /* Orange to match theme */
+    color: #fff;
+    font-weight: 600;
+    padding: 14px 40px;
+    border-radius: 50px;
+    border: none;
+    /* Updated transition for new hover effects */
+    transition: all 0.3s ease-in-out; 
+    display: inline-block; /* Ensure transform works correctly */
+  }
+  ._cta_block .btn-getstarted:hover {
+    background: #036dda; /* Slightly darker orange on hover */
+    transform: translateY(-3px) scale(1.02); /* Lifts and slightly scales */
+    box-shadow: 0 8px 20px rgba(56, 199, 255, 0.4); /* Adds a subtle glow */
+  }
+
+  /* Page Title */
+  .page-title.dark-background {
+    background-color: #000000;
+  }
+
+
+
+
+    .custom-img {
+  border-radius: 20px; /* more round corners */
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3); /* normal shadow */
+  transition: all 0.4s ease-in-out; /* smooth hover effect */
+}
+
+/* Hover effect ONLY for the image */
+.custom-img:hover {
+  box-shadow: 0 8px 8px #fd7d148f; /* stronger blue glow */
+  transform: scale(1.02); /* slight zoom */
+}
+/* On large screens make image smaller */
+@media (min-width: 992px) {
+  .custom-img {
+    max-width: 70%;   /* shrink image on desktop */
+    display: block;
+    margin: 0 auto;   /* center image */
+  }
+}
+</style>
+
+<main class="main">
+
+  <div class="page-title dark-background">
+    <div class="container position-relative">
+      <h1>Consulting & BI Solutions</h1>
+      <p>Turning your data into a strategic asset for transformative growth and intelligent decisions.</p>
+      <nav class="breadcrumbs">
+        <ol>
+          <li><a href="/">Home</a></li>
+          <li class="current">Consulting & BI</li>
+        </ol>
+      </nav>
+    </div>
+  </div>
+
+  <section id="service-details" class="service-details section">
+    <div class="container">
+
+      <div class="row gy-5 align-items-center">
+        <div class="col-lg-6" data-aos="fade-up">
+          <h2>From Data to Decisions</h2>
+          <p class="lead">
+            In today's competitive landscape, the best decisions are data-driven. We specialize in transforming your complex data into clear, actionable insights. Our core focus is to analyze what your data is telling you and provide expert technology guidance to act on it.
+          </p>
+          <p>
+            We partner with you to navigate digital transformation, implement effective technology solutions, and develop market strategies that are built on a solid foundation of business intelligence.
+          </p>
+        </div>
+        <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+          <img src="/static/img/services/services-4.webp" alt="A professional analyzing a Power BI dashboard on a large screen" class="img-fluid custom-img">
+        </div>
+      </div>
+
+      <div class="py-5 my-5">
+        <div class="text-center mb-5" data-aos="fade-up">
+          <h3>Our Strategic Services</h3>
+          <p class="lead">A holistic approach to business optimization and growth.</p>
+        </div>
+
+        <div class="row gy-5">
+          <div class="col-md-6 col-lg-4 d-flex" data-aos="fade-up" data-aos-delay="100">
+            <div class="service-card service-card-highlight-orange h-100">
+              <div class="service-icon-wrapper">
+                <i class="bi bi-bar-chart-line"></i>
+              </div>
+              <h4>Data Analysis & BI</h4>
+              <p>We unlock the story hidden in your data with custom analysis and powerful, interactive Power BI visualizations.</p>
+              <ul>
+                <li>Power BI Dashboards & Reports</li>
+                <li>Custom Data Analysis</li>
+                <li>Performance KPI Tracking</li>
+                <li>Data-Driven Storytelling</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 d-flex" data-aos="fade-up" data-aos-delay="200">
+            <div class="service-card h-100">
+              <div class="service-icon-wrapper">
+                <i class="bi bi-compass"></i>
+              </div>
+              <h4>Growth & Market Strategy</h4>
+              <p>Leveraging market data and business intelligence to craft actionable strategies for sustainable growth and expansion.</p>
+              <ul>
+                <li>Market Opportunity Analysis</li>
+                <li>Competitor Intelligence</li>
+                <li>Go-to-Market Planning</li>
+                <li>Business Model Innovation</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 d-flex" data-aos="fade-up" data-aos-delay="300">
+            <div class="service-card h-100">
+              <div class="service-icon-wrapper">
+                <i class="bi bi-shuffle"></i>
+              </div>
+              <h4>Digital Transformation</h4>
+              <p>Guiding your organization through technological and operational shifts to enhance efficiency and competitiveness.</p>
+              <ul>
+                <li>Process Automation Strategy</li>
+                <li>Workflow Optimization</li>
+                <li>Technology Adoption Planning</li>
+                <li>Change Management Support</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 d-flex" data-aos="fade-up" data-aos-delay="100">
+            <div class="service-card h-100">
+              <div class="service-icon-wrapper">
+                <i class="bi bi-cpu"></i>
+              </div>
+              <h4>Technology Consulting</h4>
+              <p>Providing expert, unbiased guidance to help you select, implement, and optimize the right technology stack for your business.</p>
+              <ul>
+                <li>IT & Tech Stack Audits</li>
+                <li>Software Selection Guidance</li>
+                <li>Digital Strategy Roadmapping</li>
+                <li>Solution Architecture</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="py-5 my-5">
+          <div class="text-center mb-5" data-aos="fade-up">
+              <h3>Our Consulting Approach</h3>
+              <p class="lead">A structured partnership to deliver clarity and tangible business outcomes.</p>
+          </div>
+          <div class="row">
+              <div class="col-md-3" data-aos="fade-up" data-aos-delay="100">
+                  <div class="process-step">
+                      <div class="process-icon"><i class="bi bi-binoculars"></i></div>
+                      <h5>1. Understand & Assess</h5>
+                      <p>We begin with a deep dive into your business, challenges, and data to understand your current state and goals.</p>
+                  </div>
+              </div>
+              <div class="col-md-3" data-aos="fade-up" data-aos-delay="200">
+                  <div class="process-step">
+                      <div class="process-icon"><i class="bi bi-clipboard-data"></i></div>
+                      <h5>2. Analyze & Strategize</h5>
+                      <p>Our experts analyze your data to uncover insights and develop a clear, strategic roadmap for action.</p>
+                  </div>
+              </div>
+              <div class="col-md-3" data-aos="fade-up" data-aos-delay="300">
+                  <div class="process-step">
+                      <div class="process-icon"><i class="bi bi-person-gear"></i></div>
+                      <h5>3. Implement & Guide</h5>
+                      <p>We build the solutions—like Power BI dashboards—and provide hands-on guidance for successful implementation.</p>
+                  </div>
+              </div>
+              <div class="col-md-3" data-aos="fade-up" data-aos-delay="400">
+                  <div class="process-step">
+                      <div class="process-icon"><i class="bi bi-arrow-up-right-circle"></i></div>
+                      <h5>4. Measure & Evolve</h5>
+                      <p>We help you track key metrics to measure impact and continuously refine your strategy for ongoing success.</p>
+                  </div>
+              </div>
+          </div>
+      </div>
+
+      <section class="_cta_block">
+        <div class="container text-center" data-aos="zoom-in">
+          <h2>Ready to Unlock Your Next Level of Growth?</h2>
+          <p class="py-3">Let's connect to discuss how data and strategy can transform your business from the inside out.</p>
+          <a href="/#contact" class="btn-getstarted">Schedule a Strategic Consultation</a>
+        </div>
+      </section>
+
+    </div>
+  </section>
+
+</main>

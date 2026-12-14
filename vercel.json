@@ -1,0 +1,11 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "cleanUrls": true,
+  "rewrites": [
+    { "source": "/submit", "destination": "/api/submit" },
+    { "source": "/work-with-us-submit", "destination": "/api/work-with-us-submit" }
+  ]
+}

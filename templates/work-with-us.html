@@ -1,0 +1,146 @@
+<!-- Custom Styles for this page -->
+<style>
+    body {
+        background-color: #f8f9fa;
+        color: #212529;
+        font-family: 'Inter', sans-serif;
+    }
+    .headerr {
+        background-color: #000000; /* Your brand's blue */
+        padding: 5rem 1rem;
+        margin-bottom: 3rem;
+        text-align: center;
+    }
+    .headerr h1 {
+        color: #036dda;
+        font-weight: 700;
+        font-size: 3.5rem;
+    }
+    .headerr p.lead {
+        color: #ffffff;
+        max-width: 800px;
+        margin: 1rem auto 0;
+        font-size: 1.25rem;
+    }
+    .breadcrumb-nav {
+        margin-bottom: 1.5rem;
+        font-size: 0.9rem;
+    }
+    .breadcrumb-nav a {
+        color: #036dda;
+        text-decoration: none;
+    }
+    .breadcrumb-nav a:hover {
+        text-decoration: underline;
+    }
+    .breadcrumb-nav .separator {
+        color: #6c757d;
+        margin: 0 0.5rem;
+    }
+    .breadcrumb-nav .current-page {
+        color: #6c757d;
+    }
+    .form-section {
+        background-color: #ffffff;
+        padding: 3rem 2.5rem;
+        border-radius: 0.5rem;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+    }
+    .form-section h2 {
+        color: #036dda;
+        font-weight: 700;
+        margin-bottom: 1rem;
+    }
+    .form-label {
+        font-weight: 500;
+        color: #495057;
+    }
+    .form-check-label {
+        font-size: 0.95rem;
+    }
+    .btn-primary {
+        background-color: #036dda;
+        border-color: #036dda;
+        padding: 0.75rem 1.5rem;
+        font-weight: 500;
+        width: 100%;
+    }
+    .btn-primary:hover {
+        background-color: #025bb0;
+        border-color: #025bb0;
+    }
+</style>
+
+<!-- Header Section -->
+<header class="headerr">
+    <div class="container">
+        <h1>Join Our Network of Innovators</h1>
+        <p class="lead">We are always looking for passionate, talented people to collaborate with us on groundbreaking projects. If you're a creator, strategist, or builder, we want to hear from you.</p>
+    </div>
+</header>
+
+<!-- Main Content -->
+<main class="container mb-5">
+    <!-- Breadcrumb Navigation -->
+    <nav aria-label="breadcrumb" class="breadcrumb-nav">
+        <a href="/">Home</a>
+        <span class="separator">/</span>
+        <span class="current-page">Work With Us</span>
+    </nav>
+
+    <div class="form-section">
+        <h2>Submit Your Profile</h2>
+        <p class="text-muted mb-4">Fill out the form below to be considered for current and future opportunities that match your skills and passion.</p>
+        
+        <form action="/work-with-us-submit" method="post">
+            <div class="row g-3">
+                <div class="col-md-6">
+                    <label for="name" class="form-label">Full Name</label>
+                    <input type="text" class="form-control" id="name" name="name" required>
+                </div>
+                <div class="col-md-6">
+                    <label for="email" class="form-label">Email Address</label>
+                    <input type="email" class="form-control" id="email" name="email" required>
+                </div>
+                <div class="col-md-6">
+                    <label for="role" class="form-label">Role of Interest</label>
+                    <select class="form-select" id="role" name="role" required>
+                        <option value="" disabled selected>Select your primary skill...</option>
+                        <option value="Digital Marketing">Digital Marketing</option>
+                        <option value="Web & E-commerce">Web & E-commerce</option>
+                        <option value="Creative & Media">Creative & Media</option>
+                        <option value="Consulting & BI">Consulting & BI</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+                <div class="col-md-6">
+                    <label for="other_role" class="form-label">If "Other", please specify</label>
+                    <input type="text" class="form-control" id="other_role" name="other_role" placeholder="e.g., Project Manager, Copywriter...">
+                </div>
+                <div class="col-12">
+                    <label for="resume_link" class="form-label">Link to Resume/CV</label>
+                    <input type="url" class="form-control" id="resume_link" name="resume_link" placeholder="https://..." required>
+                </div>
+                <div class="col-12">
+                    <label for="portfolio_link" class="form-label">Link to Portfolio (Optional)</label>
+                    <input type="url" class="form-control" id="portfolio_link" name="portfolio_link" placeholder="https://...">
+                </div>
+                <div class="col-12">
+                    <label for="additional_info" class="form-label">Additional Information (Optional)</label>
+                    <textarea class="form-control" id="additional_info" name="additional_info" rows="4" placeholder="Tell us anything else you'd like us to know, such as your availability, specific skills, or career goals."></textarea>
+                </div>
+                <div class="col-12 mt-4">
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" value="agreed" id="consent" name="consent" required>
+                        <label class="form-check-label" for="consent">
+                            I agree to Soluto storing my information for future recruitment and project opportunities.
+                        </label>
+                    </div>
+                </div>
+                <div class="col-12 mt-4">
+                    <button type="submit" class="btn btn-primary btn-lg">Submit Application</button>
+                </div>
+            </div>
+        </form>
+    </div>
+</main>

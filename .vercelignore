@@ -1,0 +1,8 @@
+.git
+.venv
+.vercel
+__pycache__
+stderr.log
+tmp
+dist
+.env*
